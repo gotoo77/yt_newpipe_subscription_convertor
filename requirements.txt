@@ -1,0 +1,13 @@
+# Convertisseur NewPipe - Requirements
+# Ce projet utilise principalement des modules Python standard
+
+# Modules Python standard utilisés (pas besoin d'installation via pip):
+# - csv, json, sys, os (conv.py)
+# - tkinter, datetime, threading (conv_gui.py)
+
+# Dépendances système pour la GUI (Ubuntu/Debian):
+# sudo apt install python3-tk
+
+# Note: tkinter est inclus avec Python mais nécessite le package système python3-tk sur Ubuntu/Debian
+
+# Version Python minimale recommandée: 3.6+
